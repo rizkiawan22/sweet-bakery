@@ -22,7 +22,7 @@
 <img width="1917" height="966" alt="image" src="https://github.com/user-attachments/assets/7508e6e2-1d3e-46a5-ad7f-8aa3f44a6504" />
 4. Keranjang
 <img width="1917" height="968" alt="image" src="https://github.com/user-attachments/assets/b6f72ee5-ae27-49e7-bedc-bfceaba5e708" />
-
+5. Checkout
 <img width="1917" height="972" alt="image" src="https://github.com/user-attachments/assets/c24d6723-1a15-469d-b7db-707bf678f1d3" />
 
 
