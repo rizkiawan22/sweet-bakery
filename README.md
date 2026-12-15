@@ -16,7 +16,7 @@
 ## Pratinjau Antarmuka (*Screenshots*)
 1. Beranda
 <img width="1917" height="970" alt="image" src="https://github.com/user-attachments/assets/84942670-397b-4837-ad7f-7c821e8dfd72" />
-2. Katalog
+2. Katalog Produk
 <img width="1917" height="971" alt="image" src="https://github.com/user-attachments/assets/aaa92db3-7415-4a7a-827e-221034bf0224" />
 3. Detail Produk
 <img width="1917" height="966" alt="image" src="https://github.com/user-attachments/assets/7508e6e2-1d3e-46a5-ad7f-8aa3f44a6504" />
