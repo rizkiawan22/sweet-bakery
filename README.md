@@ -15,6 +15,7 @@
 
 ## Pratinjau Antarmuka (*Screenshots*)
 *(Tarik dan lepas gambar screenshot Beranda, Katalog, Detail Produk, dan Checkout ke area ini)*
+*Beranda*
 <img width="1917" height="970" alt="image" src="https://github.com/user-attachments/assets/84942670-397b-4837-ad7f-7c821e8dfd72" />
 
 <img width="1917" height="971" alt="image" src="https://github.com/user-attachments/assets/aaa92db3-7415-4a7a-827e-221034bf0224" />
