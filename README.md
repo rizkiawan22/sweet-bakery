@@ -23,8 +23,10 @@
 4. Keranjang & Checkout
 <img width="1917" height="968" alt="image" src="https://github.com/user-attachments/assets/b6f72ee5-ae27-49e7-bedc-bfceaba5e708" />
 <img width="1917" height="972" alt="image" src="https://github.com/user-attachments/assets/c24d6723-1a15-469d-b7db-707bf678f1d3" />
-5. Riwayat Transaksi
+5. Riwayat Pesanan & Profil
 <img width="1915" height="970" alt="image" src="https://github.com/user-attachments/assets/f958967f-d19f-4137-90e8-4618ac5a1378" />
+<img width="1917" height="972" alt="image" src="https://github.com/user-attachments/assets/7d7a61ef-ff1a-476f-adc4-13301c3faaf8" />
+
 
 
 ## Struktur Perancangan & Teknologi Pendukung
