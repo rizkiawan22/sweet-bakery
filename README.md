@@ -16,6 +16,9 @@
 ## Pratinjau Antarmuka (*Screenshots*)
 1. Beranda
 <img width="1917" height="970" alt="image" src="https://github.com/user-attachments/assets/84942670-397b-4837-ad7f-7c821e8dfd72" />
+<img width="1910" height="972" alt="image" src="https://github.com/user-attachments/assets/5b991b73-deae-4e88-a38f-b07020179809" />
+<img width="1917" height="967" alt="image" src="https://github.com/user-attachments/assets/dafa0a83-47dd-4b48-87af-2ec603dd52cf" />
+<img width="1917" height="971" alt="image" src="https://github.com/user-attachments/assets/2f8e55ff-2a26-443b-bba9-d94ab3fc7d0e" />
 2. Katalog Produk
 <img width="1917" height="971" alt="image" src="https://github.com/user-attachments/assets/aaa92db3-7415-4a7a-827e-221034bf0224" />
 3. Detail Produk
